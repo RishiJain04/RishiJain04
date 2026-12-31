@@ -75,7 +75,7 @@ JWT, Nodemailer, Cloudinary
 
 ## Connect With Me
 
-- [LinkedIn](https://www.linkedin.com/in/rishi-jain-948574309/)
+- [LinkedIn](https://www.linkedin.com/in/rishijain04/)
 - [GitHub](https://github.com/RishiJain04)
 - [Email](mailto:rj011204@gmail.com)
 
